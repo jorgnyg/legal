@@ -22,3 +22,5 @@ Da skrives `index.html` i hver mappe og i roten. `lighthike/` er en ferdig side 
 Ett sted å rette tekst, én URL å oppdatere per app i App Store Connect, og ingen risiko for at en app
 peker på en side som er slettet. LightHike lå tidligere i `lighthike-ios-legal`; den gamle adressen
 kan bli stående som den er til den byttes i App Store Connect.
+
+<!-- rebuild 2026-11-29T14:31:38Z -->
