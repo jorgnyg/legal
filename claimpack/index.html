@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>ClaimPack — personvern og support</title>
+<style>
+  /* Fast lyst tema. Siden er en juridisk side, ikke en app: når den følger systemets mørke modus,
+     blir den i noen nettlesere invertert til lys tekst på lys bakgrunn. Her står fargene fast. */
+  :root { color-scheme: only light; }
+  html { background: #F4F6F9; }
+  body { margin: 0 auto; max-width: 720px; padding: 40px 22px 96px;
+          background: #F4F6F9; color: #0D1526;
+          font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.4px; color: #0D1526; }
+  h2 { font-size: 20px; margin: 36px 0 10px; color: #0D1526; }
+  h3 { font-size: 16px; margin: 22px 0 6px; color: #0D1526; }
+  p, li { margin: 0 0 12px; color: #1B2433; }
+  ul { padding-left: 22px; }
+  a { color: #14479E; }
+  a:visited { color: #4A3C9E; }
+  .dempet { color: #55637A; font-size: 14px; }
+  .kort { background: #FFFFFF; border: 1px solid #E2E8F1; border-radius: 16px;
+           padding: 20px 22px; margin: 22px 0 30px; }
+  nav { display: flex; gap: 14px; flex-wrap: wrap; margin: 18px 0 0; font-size: 14px; }
+  hr { border: 0; border-top: 1px solid rgba(120,140,170,.25); margin: 40px 0; }
+</style>
+</head>
+<body>
+<h1>ClaimPack</h1>
+<p class="dempet">Personvern og support · Privacy and support</p>
+<nav><a href="#personvern">Personvern</a><a href="#support">Support</a>
+<a href="#privacy">Privacy</a><a href="#support-en">Support (English)</a></nav>
+<div class="kort">
+<h2 id="personvern">Personvernerklæring</h2>
+<p>Sist oppdatert: 25. november 2026</p>
+<p>ClaimPack (norsk navn: Innbobok) er en app for å registrere innbo og lage en skadesakspak til forsikringsselskapet. Denne erklæringen forklarer hva appen gjør med opplysningene dine.</p>
+<h3>Vi samler ikke inn data om deg</h3>
+<p>Utvikleren bak ClaimPack har ingen servere som mottar opplysninger fra appen. Vi har ingen konto, ingen innlogging, ingen analyseverktøy, ingen annonser og ingen tredjepartsbiblioteker som sender data videre.</p>
+<p>Det betyr i praksis:</p>
+<ul>
+<li>Vi vet ikke hvem du er, hva du eier, eller at du bruker appen.</li>
+<li>Vi mottar ingen bruksstatistikk, krasjlogger eller identifikatorer.</li>
+<li>Vi selger eller deler ingenting, fordi vi ikke har noe å dele.</li>
+</ul>
+<h3>Hvor opplysningene ligger</h3>
+<p>Alt du registrerer — bilder, navn, priser, serienumre og notater — lagres i appens eget lager på telefonen din.</p>
+<p>Har du slått på iCloud for enheten, speiles dataene til <strong>din egen private iCloud-database</strong> gjennom Apples CloudKit. Den databasen tilhører din Apple-ID, ikke oss, og vi har ingen nøkkel eller tilgang til den. Apple behandler den etter sine vilkår. Slår du av iCloud for appen, blir alt liggende lokalt.</p>
+<p>Sletter du appen, blir de lokale dataene borte. Det som ligger i din iCloud, kan du slette i Innstillinger → Apple-ID → iCloud → Behandle kontoens lagring.</p>
+<h3>Bilder og kamera</h3>
+<p>Appen ber om tilgang til kamera og bildebibliotek bare når du legger ved et bilde eller en kvittering. Bildene kopieres inn i appens lager og forlater aldri enheten uten at du selv eksporterer dem.</p>
+<h3>Kjøp</h3>
+<p>ClaimPack Pro er et engangskjøp som går gjennom App Store. Betalingen håndteres av Apple; vi ser verken kortnummer eller fakturaadresse. Apple gir appen beskjed om at kjøpet er gjennomført, ikke hvem som kjøpte det.</p>
+<h3>Deling du selv gjør</h3>
+<p>Når du lager en skadesakspak, samler appen en ZIP-fil med PDF, CSV og bilder i appens midlertidige mappe på telefonen. Filen sendes bare dit du selv velger — Filer, e-post, meldinger eller en annen app. Vi får ingen kopi.</p>
+<h3>Barn</h3>
+<p>Appen er ikke rettet mot barn og samler ikke inn opplysninger fra noen, heller ikke barn.</p>
+<h3>Endringer</h3>
+<p>Hvis denne erklæringen endres, oppdateres datoen øverst. Siden appen ikke samler inn data, vil endringer i praksis gjelde nye funksjoner du velger å bruke.</p>
+<h3>Kontakt</h3>
+<p>Spørsmål om personvern: hello@newfarm.dev</p>
+<h2 id="support">Support</h2>
+<p>ClaimPack lager en oversikt over innboet ditt og en skadesakspak du kan sende til forsikringsselskapet: PDF per rom, CSV og originalbildene.</p>
+<h3>Ofte spurt</h3>
+<p><strong>Hvor ligger dataene mine?</strong> På telefonen. Har du iCloud slått på, speiles de til din egen private iCloud-database. Vi har ingen servere og ingen konto hos oss.</p>
+<p><strong>Hvordan lager jeg en pakke?</strong> Trykk på de tre prikkene øverst i oversikten og velg «Lag skadesakspak». Du velger om pakken skal gjelde alt, enkelte rom eller enkelte gjenstander, og om bildene skal være originaler eller nedskalerte kopier. Står du i et rom eller på en gjenstand, finnes samme valg i menyen der.</p>
+<p><strong>Pakken ble for stor for e-post</strong> Velg «Kompakt» når du lager pakken. Da skaleres bildene til 2048 px, og det legges en LES MEG.txt i pakken som sier at bildene er kopier. Originalene ligger urørt i appen.</p>
+<p><strong>Jeg fikk ikke lagt ved pakken i Gmail</strong> Pakken er en ZIP-fil og skal kunne legges ved. Kommer det fortsatt en feil, lag pakken på nytt med «Kompakt», eller del den via Filer i stedet.</p>
+<p><strong>Hva skjer hvis jeg sletter appen?</strong> Det som bare ligger lokalt, blir borte. Det som er speilet til din iCloud, blir liggende der til du sletter det selv.</p>
+<p><strong>Kjøpet mitt er borte etter ny telefon</strong> Åpne kjøpsskjermen og trykk «Gjenopprett kjøp». Kjøpet ligger på Apple-ID-en din.</p>
+<p><strong>Hvorfor spør appen om serienummer?</strong> Fordi det er det som avgjør saker for elektronikk og sykkel. Feltet er valgfritt for alt annet.</p>
+<p><strong>Regner appen ut hva jeg får i erstatning?</strong> Nei. Appen viser en veiledende nåverdi basert på selskapenes egne aldersfradrag, men det er forsikringsselskapet som vurderer og avgjør beløpet.</p>
+<h3>Kontakt</h3>
+<p>Send en e-post til hello@newfarm.dev. Skriv hvilken iPhone og iOS-versjon du bruker, og hva du gjorde da problemet oppsto.</p>
+</div>
+<hr>
+<div class="kort">
+<h2 id="privacy">Privacy policy</h2>
+<p>Last updated: 25 November 2026</p>
+<p>ClaimPack is an app for recording the contents of your home and building a claim package for your insurer. This policy explains what the app does with your information.</p>
+<h3>We do not collect data about you</h3>
+<p>The developer behind ClaimPack runs no servers that receive information from the app. There is no account, no sign-in, no analytics, no advertising and no third-party libraries that pass data on.</p>
+<p>In practice:</p>
+<ul>
+<li>We do not know who you are, what you own, or that you use the app.</li>
+<li>We receive no usage statistics, crash logs or identifiers.</li>
+<li>We sell and share nothing, because there is nothing to share.</li>
+</ul>
+<h3>Where your information lives</h3>
+<p>Everything you record — photos, names, prices, serial numbers and notes — is stored in the app&#x27;s own storage on your phone.</p>
+<p>If iCloud is enabled for the device, the data is mirrored to <strong>your own private iCloud database</strong> through Apple&#x27;s CloudKit. That database belongs to your Apple ID, not to us, and we hold no key or access to it. Apple processes it under its own terms. If you turn iCloud off for the app, everything stays local.</p>
+<p>Deleting the app removes the local data. Anything held in your iCloud can be deleted in Settings → Apple ID → iCloud → Manage Account Storage.</p>
+<h3>Photos and camera</h3>
+<p>The app asks for camera and photo library access only when you attach a photo or a receipt. Photos are copied into the app&#x27;s storage and never leave the device unless you export them yourself.</p>
+<h3>Purchases</h3>
+<p>ClaimPack Pro is a one-time purchase handled by the App Store. Payment is processed by Apple; we see neither card numbers nor billing address. Apple tells the app that a purchase completed, not who made it.</p>
+<h3>Sharing you do yourself</h3>
+<p>When you build a claim package, the app assembles a ZIP file containing the PDF, CSV and photos in the app&#x27;s temporary folder on your phone. The file goes only where you choose to send it — Files, email, messages or another app. We receive no copy.</p>
+<h3>Children</h3>
+<p>The app is not aimed at children and collects no information from anyone, including children.</p>
+<h3>Changes</h3>
+<p>If this policy changes, the date above is updated. Because the app collects no data, changes will in practice concern new features you choose to use.</p>
+<h3>Contact</h3>
+<p>Privacy questions: hello@newfarm.dev</p>
+<h2 id="support-en">Support</h2>
+<p>ClaimPack keeps an inventory of your home contents and builds a claim package you can send to your insurer: a PDF per room, a CSV and the original photos.</p>
+<h3>Frequently asked</h3>
+<p><strong>Where is my data?</strong> On your phone. If iCloud is enabled, it is mirrored to your own private iCloud database. We run no servers and have no account on our side.</p>
+<p><strong>How do I build a package?</strong> Tap the three dots at the top of the overview and choose &quot;Build claim pack&quot;. You choose whether the pack covers everything, single rooms or single items, and whether photos should be originals or downscaled copies. The same options are in the menu when you are inside a room or on an item.</p>
+<p><strong>The package was too large for email</strong> Choose &quot;Compact&quot; when building the pack. Photos are then scaled to 2048 px and a READ ME.txt is added explaining that the photos are copies. The originals stay untouched in the app.</p>
+<p><strong>I could not attach the package in Gmail</strong> The package is a ZIP file and should attach normally. If it still fails, rebuild it with &quot;Compact&quot;, or share it through Files instead.</p>
+<p><strong>What happens if I delete the app?</strong> Anything stored only on the phone is lost. Anything mirrored to your iCloud remains until you delete it yourself.</p>
+<p><strong>My purchase is gone after a new phone</strong> Open the purchase screen and tap &quot;Restore purchase&quot;. The purchase belongs to your Apple ID.</p>
+<p><strong>Why does the app ask for a serial number?</strong> Because that is what decides electronics and bicycle claims. The field is optional for everything else.</p>
+<p><strong>Does the app calculate my settlement?</strong> No. The app shows an indicative current value based on the insurers&#x27; own age deductions, but the insurer assesses and decides the amount.</p>
+<h3>Contact</h3>
+<p>Send an email to hello@newfarm.dev. Mention which iPhone and iOS version you use, and what you were doing when the problem appeared.</p>
+</div>
+<p class="dempet">ClaimPack · Jørgen Nygaard · <a href="mailto:hello@newfarm.dev">hello@newfarm.dev</a></p>
+</body>
+</html>
