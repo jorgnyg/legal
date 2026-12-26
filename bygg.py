@@ -21,6 +21,8 @@ APPER = [
     {"mappe": "exifkit", "navn": "ExifKit", "undertittel": "Bildemetadata / photo metadata"},
     {"mappe": "lighthike", "navn": "LightHike", "undertittel": "Pakkeliste / packing weight",
      "ferdig": True},
+    {"mappe": "co-parenting-record", "navn": "Co-Parenting Record",
+     "undertittel": "Samforeldrejournal / co-parenting record"},
 ]
 
 SKALL = """<!doctype html>

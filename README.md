@@ -7,6 +7,7 @@ URL-ene blir:
 - `https://jorgnyg.github.io/legal/claimpack/` — ClaimPack
 - `https://jorgnyg.github.io/legal/exifkit/` — ExifKit
 - `https://jorgnyg.github.io/legal/lighthike/` — LightHike
+- `https://jorgnyg.github.io/legal/co-parenting-record/` — Co-Parenting Record
 
 ## Legge til eller endre tekst
 
