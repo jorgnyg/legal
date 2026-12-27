@@ -23,6 +23,7 @@ APPER = [
      "ferdig": True},
     {"mappe": "co-parenting-record", "navn": "Co-Parenting Record",
      "undertittel": "Samforeldrejournal / co-parenting record"},
+    {"mappe": "foil-ledger", "navn": "Foil Ledger", "undertittel": "Kortsamling og priser / card collection and prices"},
 ]
 
 SKALL = """<!doctype html>

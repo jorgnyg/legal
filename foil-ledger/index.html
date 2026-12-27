@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Foil Ledger — personvern og support</title>
+<style>
+  /* Fast lyst tema. Siden er en juridisk side, ikke en app: når den følger systemets mørke modus,
+     blir den i noen nettlesere invertert til lys tekst på lys bakgrunn. Her står fargene fast. */
+  :root { color-scheme: only light; }
+  html { background: #F4F6F9; }
+  body { margin: 0 auto; max-width: 720px; padding: 40px 22px 96px;
+          background: #F4F6F9; color: #0D1526;
+          font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.4px; color: #0D1526; }
+  h2 { font-size: 20px; margin: 36px 0 10px; color: #0D1526; }
+  h3 { font-size: 16px; margin: 22px 0 6px; color: #0D1526; }
+  p, li { margin: 0 0 12px; color: #1B2433; }
+  ul { padding-left: 22px; }
+  a { color: #14479E; }
+  a:visited { color: #4A3C9E; }
+  .dempet { color: #55637A; font-size: 14px; }
+  .kort { background: #FFFFFF; border: 1px solid #E2E8F1; border-radius: 16px;
+           padding: 20px 22px; margin: 22px 0 30px; }
+  nav { display: flex; gap: 14px; flex-wrap: wrap; margin: 18px 0 0; font-size: 14px; }
+  hr { border: 0; border-top: 1px solid rgba(120,140,170,.25); margin: 40px 0; }
+</style>
+</head>
+<body>
+<h1>Foil Ledger</h1>
+<p class="dempet">Personvern og support · Privacy and support</p>
+<nav><a href="#personvern">Personvern</a><a href="#support">Support</a>
+<a href="#privacy">Privacy</a><a href="#support-en">Support (English)</a></nav>
+<div class="kort">
+<h2 id="personvern">Personvernerklæring</h2>
+<p>Sist oppdatert: 27. desember 2026</p>
+<p>Foil Ledger er en uoffisiell app for å holde orden på en samling av kort fra samlekortspill, på iPhone. Appen er ikke tilknyttet, godkjent av eller sponset av Nintendo, The Pokémon Company, Creatures eller GAME FREAK.</p>
+<h3>Vi samler ikke inn opplysninger</h3>
+<p>Det finnes ingen konto, ingen innlogging, ingen analyse, ingen reklame, ingen sporing og ingen bibliotek for krasjrapportering. Vi driver ingen server som mottar opplysninger fra appen.</p>
+<h3>Det appen lagrer på telefonen</h3>
+<ul>
+<li>samlingen din: kort, variant, stand, antall, betalt pris, kjøpsdato og notater</li>
+<li>prispunktene appen lagrer for å tegne kurver</li>
+<li>den mellomlagrede kortkatalogen (navn, nummer, sett, bilder) og de siste prisene den leste</li>
+<li>hvilken valuta du viser (EUR eller USD)</li>
+</ul>
+<p>Ingenting av dette sendes til oss eller til andre. Sletter du appen, forsvinner alt.</p>
+<h3>Det appen sender over nettet</h3>
+<p>For å vise kortkatalog, kortbilder og priser henter appen data og bilder fra det offentlige TCGdex-API-et (api.tcgdex.net) og TCGdexs bildevert. En forespørsel inneholder bare identifikatoren til kortet eller listesiden den henter; ingen samlingsdata, personopplysninger eller kontodata følger med. Cardmarket (EUR) og TCGplayer (USD) er priskildene som oppgis i TCGdexs data; appen kontakter dem ikke direkte.</p>
+<h3>Kamera</h3>
+<p>Kameraet brukes bare mens skannelinjeskjermen er åpen, for å lese navnet og samlernummeret som står på kortet og gjenkjenne bildet. Bildene behandles på iPhonen og lastes aldri opp eller lagres av appen.</p>
+<h3>Det appen ikke gjør</h3>
+<ul>
+<li>ingen tilgang til kontakter, bilder, posisjon, mikrofon eller helsedata</li>
+<li>ingen innlogging via tredjepart</li>
+<li>ingen kjøp i appen i denne versjonen</li>
+<li>selger eller deler ingenting, fordi ingenting samles inn</li>
+</ul>
+<h3>Barn</h3>
+<p>Appen samler ikke bevisst inn personopplysninger fra noen, heller ikke barn.</p>
+<h3>Dine valg</h3>
+<p>Du kan eksportere samlingen som JSON eller CSV fra Innstillinger og ta vare på filen selv. Sletter du appen, slettes alt appen har lagret.</p>
+<h3>Endringer</h3>
+<p>Endres denne erklæringen, legges den oppdaterte teksten ut på denne adressen.</p>
+<h3>Kontakt</h3>
+<p>Spørsmål om personvern: hello@newfarm.dev.</p>
+<h2 id="support">Support</h2>
+<p>Foil Ledger holder orden på en egen samling av kort fra samlekortspill: registrer kort du eier, legg til et kort ved å peke kameraet mot det, og følg verdien av kortet og samlingen over tid. Appen er uoffisiell og ikke tilknyttet Nintendo, The Pokémon Company, Creatures eller GAME FREAK.</p>
+<h3>Ofte spurt</h3>
+<p><strong>Hvor lagres samlingen?</strong> På iPhonen, i appens eget lager. Det finnes ingen konto og ingen server, og ingenting synkroniseres mellom enheter. Eksporter JSON eller CSV fra Innstillinger om du vil ha en kopi.</p>
+<p><strong>Hvor kommer prisene fra?</strong> Kortkatalog, bilder og priser kommer fra det offentlige TCGdex-API-et. USD-priser er TCGplayers markedspris og EUR-priser er Cardmarkets trendpris (gjennomsnitt som reserve), slik TCGdex oppgir dem. Hver prislinje i appen viser kilde og datoen prisen ble lest.</p>
+<p><strong>Hvorfor står det «No price from source» på et kort?</strong> Enkelte varianter, for eksempel reverse holo i EUR, har ingen pris i kildedataene. Appen viser aldri 0 eller et anslått tall i stedet for en pris som mangler.</p>
+<p><strong>Hvorfor er prishistorikken kort?</strong> TCGdex har bare dagens priser, ingen datert historikk. Appen lagrer ett prispunkt per dag på telefonen, fra dagen du åpner den første gang, og tegner kurvene fra disse punktene. Dagspunkter beholdes i 90 dager, deretter ett punkt per uke i inntil to år.</p>
+<p><strong>Appen viser at prisene er gamle</strong> En pris eldre enn tre dager får en advarsel. Oppdater når du har nett.</p>
+<p><strong>Kameraet finner ikke kortet</strong> Hold kortet flatt i godt lys og fyll bildet med det. Er bildet uskarpt, ber appen deg holde stille i stedet for å gjette. Er skanningen usikker, viser bekreftelsesarket de fem beste forslagene, og «Search instead» finner kortet på navn eller samlernummer. Ingenting legges til uten at du bekrefter.</p>
+<p><strong>Trenger jeg nett?</strong> Første gang lastes kortkatalogen ned, rundt 2,4 MB. Etterpå virker appen uten nett med prisene den sist leste.</p>
+<p><strong>Hvordan bytter jeg valuta?</strong> Innstillinger har en bryter for EUR / USD. Priser og totaler bruker prisen i valgt valuta; totalene teller bare kort som har en pris i den valutaen, og sier hvor mange kort som er utelatt.</p>
+<p><strong>Kan jeg eksportere samlingen?</strong> Ja: Innstillinger, eksporter JSON eller CSV, og del via systemets delingsark.</p>
+<p><strong>Hva skjer om jeg sletter appen?</strong> Alt som er lagret på telefonen, fjernes. Eksporter først om du vil beholde en kopi.</p>
+<h3>Kontakt</h3>
+<p>Send en e-post til hello@newfarm.dev. Oppgi iPhone-modell, iOS-versjon og hva du gjorde da problemet oppstod.</p>
+</div>
+<hr>
+<div class="kort">
+<h2 id="privacy">Privacy policy</h2>
+<p>Last updated: 27 December 2026</p>
+<p>Foil Ledger is an unofficial collector&#x27;s app for tracking a trading card game collection on your iPhone. It is not affiliated with, endorsed by or sponsored by Nintendo, The Pokémon Company, Creatures or GAME FREAK.</p>
+<h3>We do not collect data</h3>
+<p>There is no account, no sign-in, no analytics, no advertising, no tracking and no crash-reporting library. We run no server that receives information from the app.</p>
+<h3>What the app stores on your phone</h3>
+<ul>
+<li>your collection: cards, variant, condition, quantity, price paid, purchase date and notes</li>
+<li>the price snapshots the app saves to build charts</li>
+<li>the cached card catalogue (names, numbers, sets, images) and the last prices it read</li>
+<li>your display-currency setting (EUR or USD)</li>
+</ul>
+<p>Nothing on that list is sent to us or to anyone else. Deleting the app removes all of it.</p>
+<h3>What the app sends over the network</h3>
+<p>To show the card catalogue, card images and prices, the app asks the public TCGdex API (api.tcgdex.net) and TCGdex&#x27;s image host for card data and pictures. A request carries only the identifier of the card or the list page being fetched; no collection data, no personal data and no account data goes with it. Cardmarket (EUR) and TCGplayer (USD) are the price sources quoted inside TCGdex&#x27;s data; the app does not contact them directly.</p>
+<h3>Camera</h3>
+<p>The camera is used only while the scan screen is open, to read the printed name and collector number on a card and to match the artwork. Frames are processed on the iPhone and are never uploaded or saved by the app.</p>
+<h3>What the app does not do</h3>
+<ul>
+<li>no access to contacts, photos, location, microphone or health data</li>
+<li>no third-party login</li>
+<li>no in-app purchases in this version</li>
+<li>no data sold or shared, because no data is collected</li>
+</ul>
+<h3>Children</h3>
+<p>The app does not knowingly collect personal data from anyone, including children.</p>
+<h3>Your choices</h3>
+<p>You can export your collection as JSON or CSV from Settings and keep or share that file yourself. Removing the app deletes everything the app stored.</p>
+<h3>Changes</h3>
+<p>If this policy changes, the updated text is published at this address.</p>
+<h3>Contact</h3>
+<p>Questions about privacy: hello@newfarm.dev.</p>
+<h2 id="support-en">Support</h2>
+<p>Foil Ledger keeps a personal collection of trading card game cards: log cards you own, add a card by pointing the camera at it, and follow card and collection value over time. It is an unofficial app, not affiliated with Nintendo, The Pokémon Company, Creatures or GAME FREAK.</p>
+<h3>Frequently asked</h3>
+<p><strong>Where is my collection stored?</strong> On your iPhone, in the app&#x27;s own storage. There is no account and no server. Nothing is synced between devices; export JSON or CSV from Settings if you want a copy.</p>
+<p><strong>Where do prices come from?</strong> The card catalogue, images and prices come from the public TCGdex API. USD quotes are TCGplayer market prices and EUR quotes are Cardmarket trend prices (average as fallback), as reported by TCGdex. Every price line in the app shows its source and the date it was read.</p>
+<p><strong>Why does a card say &quot;No price from source&quot;?</strong> Some variants, for example a reverse holo quoted in EUR, have no price in the source data. The app never shows 0 or an estimated number in place of a missing price.</p>
+<p><strong>Why is my price history short?</strong> TCGdex offers current prices only, no dated history. The app saves one snapshot per day on your phone, starting the day you first open it, and builds the charts from those snapshots. Daily points are kept for 90 days, then one point per week for up to two years.</p>
+<p><strong>The app shows that prices are old</strong> A price older than three days gets a warning chip. Refresh when you have a connection.</p>
+<p><strong>The camera does not find my card</strong> Hold the card flat in good light and fill the frame with it. When the image is blurry the app asks you to hold steady instead of guessing. When the scan is unsure, the confirm sheet shows the top five candidates, and &quot;Search instead&quot; finds the card by name or collector number. Nothing is added without your confirmation.</p>
+<p><strong>Do I need a connection?</strong> The first launch downloads the card catalogue, about 2.4 MB. After that the app works offline with the prices it last read.</p>
+<p><strong>How do I change currency?</strong> Settings has a EUR / USD switch. Prices and totals use the quote in the chosen currency; totals count only cards that have a quote in it and say how many cards were left out.</p>
+<p><strong>Can I export my collection?</strong> Yes: Settings, export JSON or CSV, shared through the system share sheet.</p>
+<p><strong>What happens if I delete the app?</strong> Everything stored on the phone is removed. Export first if you want to keep a copy.</p>
+<h3>Contact</h3>
+<p>Send an email to hello@newfarm.dev. Mention your iPhone model, iOS version, and what you were doing when the problem appeared.</p>
+</div>
+<p class="dempet">Foil Ledger · Jørgen Nygaard · <a href="mailto:hello@newfarm.dev">hello@newfarm.dev</a></p>
+</body>
+</html>
