@@ -25,7 +25,8 @@ Nothing on that list is sent to us or to anyone else. Deleting the app removes a
 To show the card catalogue, card images and prices, the app asks the public TCGdex API
 (api.tcgdex.net) and TCGdex's image host for card data and pictures. A request carries only the
 identifier of the card or the list page being fetched; no collection data, no personal data and no
-account data goes with it. Cardmarket (EUR) and TCGplayer (USD) are the price sources quoted inside
+account data goes with it. Card details are requested one card at a time, so TCGdex can see which
+card ids a device asks for; the app never sends the collection as a list. Cardmarket (EUR) and TCGplayer (USD) are the price sources quoted inside
 TCGdex's data; the app does not contact them directly.
 
 ## Camera

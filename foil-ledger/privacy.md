@@ -25,7 +25,8 @@ Ingenting av dette sendes til oss eller til andre. Sletter du appen, forsvinner 
 For å vise kortkatalog, kortbilder og priser henter appen data og bilder fra det offentlige
 TCGdex-API-et (api.tcgdex.net) og TCGdexs bildevert. En forespørsel inneholder bare identifikatoren
 til kortet eller listesiden den henter; ingen samlingsdata, personopplysninger eller kontodata
-følger med. Cardmarket (EUR) og TCGplayer (USD) er priskildene som oppgis i TCGdexs data; appen
+følger med. Kortdetaljer hentes ett kort om gangen, så TCGdex kan se hvilke kort-id-er en enhet
+spør etter; appen sender aldri samlingen som en liste. Cardmarket (EUR) og TCGplayer (USD) er priskildene som oppgis i TCGdexs data; appen
 kontakter dem ikke direkte.
 
 ## Kamera
